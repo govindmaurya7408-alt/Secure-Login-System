@@ -1,0 +1,1 @@
+A secure and modern authentication system built with Python, Flask, HTML, CSS, and SQLite. This project demonstrates industry-standard security practices including password hashing, session management, input validation, SQL injection prevention, and Two-Factor Authentication (2FA).
